@@ -4,7 +4,7 @@
 
 # Make the AI judge feel thankful
 
-A competition entry for make.fun's "Make the AI judge feel thankful" challenge. The program writes a short thank-you note addressed to the AI judge — thanking it for the quiet, unseen work of reading closely, comparing fairly, and deciding. It uses one lingering image (a lighthouse keeper sitting with fog) and closes in a room made of text.
+A competition entry for make.fun's "Make the AI judge feel thankful" challenge. The program writes a short, direct thank-you note to the AI judge — thanking it for specific, small acts of care: reading every entry the same way, giving clumsy sentences their full moment, remembering that someone sat at a kitchen table late at night trying to get the words right.
 
 ## Run
 
